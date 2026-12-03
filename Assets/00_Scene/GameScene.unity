@@ -1099,11 +1099,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bd42ca3761e1a7a428a9fb4352d982a7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Capybara
-  _visual: {fileID: 8302042092751504131}
-  _punchScale: 0.2
-  _punchDuration: 0.15
-  _punchVibrato: 5
-  _punchElasticity: 0.5
 --- !u!1 &1690889401
 GameObject:
   m_ObjectHideFlags: 0
@@ -1268,6 +1263,8 @@ GameObject:
   - component: {fileID: 8302042092751504131}
   - component: {fileID: 8440794017275423392}
   - component: {fileID: 1753083437938617453}
+  - component: {fileID: 8440794017275423394}
+  - component: {fileID: 8440794017275423393}
   m_Layer: 0
   m_Name: Visual
   m_TagString: Untagged
@@ -1933,6 +1930,36 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &8440794017275423393
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 97251820431434718}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11cc99888c7a17249b20baf2a5930e9a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScaleFeedback
+  _punchScale: 0.2
+  _punchDuration: 0.15
+  _punchVibrato: 5
+  _punchElasticity: 0.5
+--- !u!114 &8440794017275423394
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 97251820431434718}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd4517ae60a3acd4e9a30b74a7961a8b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FlashFeedback
+  _flashColor: {r: 1, g: 0, b: 0, a: 1}
+  _flashDuration: 0.2
 --- !u!1 &8697712591962243326
 GameObject:
   m_ObjectHideFlags: 0
