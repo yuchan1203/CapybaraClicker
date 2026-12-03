@@ -855,6 +855,7 @@ GameObject:
   - component: {fileID: 1753083437938617453}
   - component: {fileID: 8440794017275423394}
   - component: {fileID: 8440794017275423393}
+  - component: {fileID: 8440794017275423395}
   m_Layer: 0
   m_Name: Visual
   m_TagString: Untagged
@@ -7870,6 +7871,22 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FlashFeedback
   _flashColor: {r: 1, g: 0, b: 0, a: 1}
   _flashDuration: 0.2
+--- !u!114 &8440794017275423395
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 97251820431434718}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78ade4931a8092f43a682973b8479d8a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CameraShakeFeedback
+  _shakeDuration: 0.15
+  _shakeStrength: 0.12
+  _shakeVibrato: 10
+  _shakeRandomness: 90
 --- !u!1 &8451637039332651954
 GameObject:
   m_ObjectHideFlags: 0
