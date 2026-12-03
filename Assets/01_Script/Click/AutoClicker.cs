@@ -33,6 +33,7 @@ public class AutoClicker : MonoBehaviour
 
         // 시간을 0으로 돌리고 대미지 1로 때린다.
         _elapsed = 0f;
-        _capybara.Hit(GameManager.Instance.AutoPower);
+        ClickInfo clickInfo = new ClickInfo(GameManager.Instance.AutoPower, _capybara.transform.position, ClickType.Auto);
+        _capybara.Hit(clickInfo);
     }
 }
