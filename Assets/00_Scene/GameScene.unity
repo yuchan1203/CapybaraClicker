@@ -4793,6 +4793,9 @@ GameObject:
   - component: {fileID: 6029854619017142362}
   - component: {fileID: 6029854619017142361}
   - component: {fileID: 6029854619017142360}
+  - component: {fileID: 6029854619017142363}
+  - component: {fileID: 6029854619017142365}
+  - component: {fileID: 6029854619017142364}
   m_Layer: 0
   m_Name: Capybara
   m_TagString: Untagged
@@ -5574,6 +5577,45 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1edc8dfe0640b4642a779fabfc4d8c20, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FeedbackContainer
+--- !u!114 &6029854619017142363
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5172437073731298717}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d75a0843124da2d4aa8abbb0f9c8f80a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DamageFloaterFeedback
+  _floaterPrefab: {fileID: 7611886608609204985, guid: 46fdc9ff59bf72432db1657282610f6e, type: 3}
+--- !u!114 &6029854619017142364
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5172437073731298717}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06ff8d98f7d86d142aa285eddae617cc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EffectFeedback
+  _effectPrefab: {fileID: 8680598818964007281, guid: be9a1ccfd7ef51fb124b103c3ae38fb5, type: 3}
+--- !u!114 &6029854619017142365
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5172437073731298717}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06ff8d98f7d86d142aa285eddae617cc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EffectFeedback
+  _effectPrefab: {fileID: 8680598818964007281, guid: 8a898e6b26513c1b213495ea704fd8b4, type: 3}
 --- !u!4 &6095581813779697427
 Transform:
   m_ObjectHideFlags: 0
