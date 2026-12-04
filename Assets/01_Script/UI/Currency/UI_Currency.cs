@@ -10,7 +10,7 @@ public class UI_Currency : MonoBehaviour
     private void Start()
     {
         // 골드 변경 이벤트를 구독한다.
-        GameManager.Instance.OnGoldChanged += Refresh;
+        CurrencyManager.Instance.OnGoldChanged += Refresh;
 
         // 현재 골드로 표시를 한 번 맞춘다.
         Refresh();
@@ -19,18 +19,18 @@ public class UI_Currency : MonoBehaviour
     private void OnDestroy()
     {
         // 인스턴스가 이미 사라졌으면 해제할 것이 없다.
-        if (GameManager.Instance == null)
+        if (CurrencyManager.Instance == null)
         {
             return;
         }
 
         // 골드 변경 이벤트 구독을 해제한다.
-        GameManager.Instance.OnGoldChanged -= Refresh;
+        CurrencyManager.Instance.OnGoldChanged -= Refresh;
     }
 
     private void Refresh()
     {
         // 현재 골드를 천 단위 쉼표 형식으로 텍스트에 넣는다.
-        _goldText.text = GameManager.Instance.Gold.ToFormattedString();
+        _goldText.text = CurrencyManager.Instance.Gold.ToFormattedString();
     }
 }
