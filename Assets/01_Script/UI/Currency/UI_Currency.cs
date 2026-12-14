@@ -1,7 +1,7 @@
 using TMPro;
 using UnityEngine;
 
-// 상단 골드 칸에 현재 골드를 표시하는 UI 클래스.
+// 상단 골드 칸과 젬 칸에 현재 재화를 표시하는 UI 클래스.
 public class UI_Currency : MonoBehaviour
 {
     [SerializeField] private TextMeshProUGUI _goldText;
@@ -9,11 +9,12 @@ public class UI_Currency : MonoBehaviour
 
     private void Start()
     {
-        // 골드 변경 이벤트를 구독한다.
-        CurrencyManager.Instance.OnGoldChanged += Refresh;
+        // 재화 변경 이벤트를 구독한다.
+        CurrencyManager.Instance.OnCurrencyChanged += Refresh;
 
-        // 현재 골드로 표시를 한 번 맞춘다.
-        Refresh();
+        // 현재 골드와 젬으로 표시를 한 번 맞춘다.
+        Refresh(CurrencyManager.Instance.Get(CurrencyType.Gold));
+        Refresh(CurrencyManager.Instance.Get(CurrencyType.Gem));
     }
 
     private void OnDestroy()
@@ -24,13 +25,19 @@ public class UI_Currency : MonoBehaviour
             return;
         }
 
-        // 골드 변경 이벤트 구독을 해제한다.
-        CurrencyManager.Instance.OnGoldChanged -= Refresh;
+        // 재화 변경 이벤트 구독을 해제한다.
+        CurrencyManager.Instance.OnCurrencyChanged -= Refresh;
     }
 
-    private void Refresh()
+    private void Refresh(Currency currency)
     {
-        // 현재 골드를 천 단위 쉼표 형식으로 텍스트에 넣는다.
-        _goldText.text = CurrencyManager.Instance.Gold.ToFormattedString();
+        // 바뀐 재화의 종류에 맞는 칸에 잔액을 적는다.
+        if (currency.Type == CurrencyType.Gem)
+        {
+            _gemText.text = currency.ToFormattedString();
+            return;
+        }
+
+        _goldText.text = currency.ToFormattedString();
     }
 }

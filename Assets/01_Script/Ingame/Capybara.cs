@@ -20,8 +20,11 @@ public class Capybara : MonoBehaviour
             return;
         }
 
+        // 대미지를 골드로 만든다.
+        Currency damage = new Currency(CurrencyType.Gold, clickInfo.Damage);
+
         // 대미지만큼 골드를 올린다.
-        CurrencyManager.Instance.AddGold(clickInfo.Damage);
+        CurrencyManager.Instance.Add(damage);
 
         // 클릭 정보를 넘겨 연출을 모두 재생한다.
         _feedbackContainer.PlayAll(clickInfo);
