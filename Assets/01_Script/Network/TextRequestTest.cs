@@ -27,7 +27,7 @@ public class TextRequestTest : MonoBehaviour
         yield return request.SendWebRequest();
 
         // 3. 요청이 실패한다면 이유를 확인한다.
-        if (request.isNetworkError || request.isHttpError)
+        if (request.result != UnityWebRequest.Result.Success)
         {
             Debug.Log(request.error);
             yield break;
